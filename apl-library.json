@@ -1,20 +1,20 @@
 {
-  "name": "hvdaccelerators",
-  "package": "hvdaccelerators",
-  "version": "1.0.0",
-  "title": "مكتبة hvdaccelerators للغة APL",
-  "description": "مكتبة hvdaccelerators للغة APL. كلمات عربية للغة APL تلف حزمة hvdaccelerators.",
-  "entry": "hvdaccelerators_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hvdaccelerators"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hvdaccelerators"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hvdaccelerators"
+ "name": "hvdaccelerators",
+ "package": "hvdaccelerators",
+ "version": "1.0.0",
+ "title": "مكتبة hvdaccelerators للغة APL",
+ "description": "تسريع حساب بصمات الفيديو PDQ بأسماء عربية: تحويل التجزئات إلى سادس عشري.",
+ "entry": "hvdaccelerators_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hvdaccelerators"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hvdaccelerators"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hvdaccelerators"
 }
